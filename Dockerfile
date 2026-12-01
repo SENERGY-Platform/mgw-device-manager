@@ -10,7 +10,7 @@ COPY . /app
 
 RUN CGO_ENABLED=1 GOOS=linux go build -o manager -ldflags="-X 'main.version=$VERSION'" main.go
 
-FROM alpine:3.20
+FROM alpine:3.24
 
 RUN mkdir -p /opt/device-manager /opt/device-manager/data /opt/device-manager/include
 WORKDIR /opt/device-manager
