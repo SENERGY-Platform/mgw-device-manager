@@ -7,7 +7,7 @@ require (
 	github.com/SENERGY-Platform/go-service-base/config-hdl v1.2.0
 	github.com/SENERGY-Platform/go-service-base/logger v1.0.0
 	github.com/SENERGY-Platform/go-service-base/sql-db-hdl v0.0.1
-	github.com/SENERGY-Platform/go-service-base/srv-info-hdl v0.0.3
+	github.com/SENERGY-Platform/go-service-base/srv-info-hdl v0.2.0
 	github.com/SENERGY-Platform/go-service-base/srv-info-hdl/lib v0.0.2
 	github.com/SENERGY-Platform/go-service-base/util v1.1.0
 	github.com/SENERGY-Platform/go-service-base/watchdog v0.4.2
@@ -15,7 +15,7 @@ require (
 	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/gin-contrib/requestid v1.0.10
 	github.com/gin-gonic/gin v1.12.0
-	github.com/mattn/go-sqlite3 v1.14.53
+	github.com/mattn/go-sqlite3 v1.14.55
 	github.com/y-du/go-log-level v1.0.0
 )
 
